@@ -1,0 +1,33 @@
+# Image data -- far too big for git.  Keep source frames outside the repo, or
+# add a small sample folder and un-ignore it explicitly here.
+*.jpg
+*.jpeg
+*.png
+*.tif
+*.tiff
+
+# Source frame folders
+Test Images/
+Whole_sequence/
+
+# Rendered output
+aligned/
+aligned_*/
+**/overlay/
+
+# Measurements written next to the output
+centres.csv
+manifest.csv
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.python-version
+
+# Editors / OS
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini
