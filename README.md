@@ -39,7 +39,7 @@ On the GitHub page, click the green **Code** button → **Download ZIP**.
 Right-click the downloaded ZIP → **Extract All…** → choose somewhere easy like
 `C:\eclipse_align`. You should end up with `C:\eclipse_align\eclipse_align.py`.
 
-*(If you already use git: `git clone https://github.com/YOUR-USERNAME/eclipse-align.git`)*
+*(If you already use git: `git clone https://github.com/YOUR-USERNAME/Eclipse_Tracker_Public.git`)*
 
 ### 3. Open a terminal in that folder
 
