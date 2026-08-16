@@ -53,6 +53,10 @@ Usage
 
     # re-render with different framing, reusing the measured centres
     python eclipse_align.py -i ... -o ... --centres out/centres.csv --fov 2
+
+Required Notice: Copyright 2026 Rick Thomas
+Licensed under the PolyForm Noncommercial License 1.0.0 -- free for personal,
+hobby, educational and other noncommercial use.  See LICENSE.md.
 """
 
 from __future__ import annotations

@@ -361,3 +361,24 @@ and re-render, or use `--overwrite`.
 - Python 3.9 or newer (tested on 3.12)
 - `numpy` and `opencv-python` — `pip install -r requirements.txt`
 - Roughly 220 MB of disk per 1000 output frames at 4K
+
+---
+
+## Licence
+
+[PolyForm Noncommercial License 1.0.0](LICENSE.md) — copyright 2026 Rick Thomas.
+
+**Free for personal and noncommercial use.** That explicitly covers hobby
+projects, amateur astronomy, personal study, private entertainment, research and
+experiment, and use by educational institutions, charities, public research
+bodies and government organisations. Point a telescope at the sky, run this on
+the results, publish the movie — all fine.
+
+Selling it, or using it as part of a commercial product or service, needs
+permission. Ask me.
+
+You may modify it and share your changes, as long as recipients also get these
+terms and the `Required Notice:` line.
+
+*Note for contributors: this is a source-available licence, not an
+OSI-approved open-source one.*
